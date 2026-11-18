@@ -1,6 +1,6 @@
 {
-  "checked": "2026-10-18",
-  "note": "Firms accredited for CBAM verification, each read on its accreditation body's own publication. The Commission had published no list on the checked date. since = the date of the accreditation decision or scope. groups = CBAM activity groups of Annex I to Delegated Regulation (EU) 2025/2551. Accredia's news item of 6 Oct 2026 gives other groups for RINA and SGS than its signed decision Rev. 01; the decision is used.",
+  "checked": "2026-11-18",
+  "note": "Firms accredited for CBAM verification, each read on its accreditation body's own publication. The Commission had published no list on the checked date. since = the date of the accreditation decision or scope. groups = CBAM activity groups of Annex I to Delegated Regulation (EU) 2025/2551. Accredia's news item of 6 Oct 2026 gives other groups for RINA and SGS than its signed decision Rev. 01; the decision is used. DNV, ICMQ and Korean Standards Association: Accredia register (CSACI annexes of 23 Oct 2026), read 18 Nov 2026; iso is the accreditation body's country, not the firm's.",
   "verifiers": [
     {
       "name": "EmiCert S.A.",
@@ -41,6 +41,11 @@
       "since": "2026-10-13",
       "groups": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "LI", "LII"],
       "url": "https://ackrediteringar.swedac.se/en/1639"
-    }
+    },
+    {"name": "Integrated Sustainable Solutions Company (ISSC)", "iso": "NL", "nab": "RvA", "since": "2026-10-22", "groups": ["I", "II", "III", "IV", "V", "VII", "VIII", "LII"], "url": "https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V118-sce.pdf"},
+    {"name": "DNV Business Assurance Italy S.r.l.", "iso": "IT", "nab": "Accredia", "since": "2026-10-23", "groups": ["I", "II", "III", "IV", "V", "VI", "VIII", "LI", "LII"], "url": "https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0027"},
+    {"name": "ICMQ S.p.A. Società Benefit", "iso": "IT", "nab": "Accredia", "since": "2026-10-23", "groups": ["I", "V", "VII", "VIII", "LII"], "url": "https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0035"},
+    {"name": "Korean Standards Association", "iso": "IT", "nab": "Accredia", "since": "2026-10-23", "groups": ["V", "VI", "VII", "VIII", "LII"], "url": "https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=5521"},
+    {"name": "SGS Belgium NV", "iso": "BE", "nab": "BELAC", "since": "2026-11-05", "groups": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "LI", "LII"], "url": "https://ng3.economie.fgov.be/NI/belac/ghg/scope_pdf/005-VV.pdf"}
   ]
 }

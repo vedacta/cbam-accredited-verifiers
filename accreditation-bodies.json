@@ -1,7 +1,7 @@
 {
   "source": "European Commission, State-of-play CBAM accreditation (PDF on the CBAM verification page)",
   "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en",
-  "date": "2026-10-21",
+  "date": "2026-11-13",
   "note": "accepts / thirdCountry / acceptingThird: true, false, null (N/A) or a date string 'YYYY-MM' when the Commission's table gives an expected month.",
   "bodies": [
     { "iso": "AT", "nab": "Akkreditierung Austria (AA)", "agreed": true, "accepts": true, "thirdCountry": false, "acceptingThird": false },
@@ -17,6 +17,7 @@
     { "iso": "DE", "nab": "Deutsche Akkreditierungsstelle (DAkkS)", "agreed": true, "accepts": true, "thirdCountry": false, "acceptingThird": false },
     { "iso": "GR", "nab": "Hellenic Accreditation System (ESYD)", "agreed": true, "accepts": true, "thirdCountry": true, "acceptingThird": true },
     { "iso": "HU", "nab": "National Accreditation Authority (NAH)", "agreed": true, "accepts": false, "thirdCountry": false, "acceptingThird": null },
+    { "iso": "IS", "nab": "Icelandic Service for Accreditation (ISAC)", "agreed": false, "accepts": null, "thirdCountry": false, "acceptingThird": null },
     { "iso": "IE", "nab": "Irish National Accreditation Board (INAB)", "agreed": false, "accepts": null, "thirdCountry": false, "acceptingThird": null },
     { "iso": "IT", "nab": "Ente Italiano di Accreditamento (Accredia)", "agreed": true, "accepts": true, "thirdCountry": true, "acceptingThird": true },
     { "iso": "LV", "nab": "Latvian National Accreditation Bureau (LATAK)", "agreed": true, "accepts": true, "thirdCountry": false, "acceptingThird": false },
@@ -31,6 +32,6 @@
     { "iso": "SK", "nab": "Slovak National Accreditation Service (SNAS)", "agreed": true, "accepts": true, "thirdCountry": true, "acceptingThird": true },
     { "iso": "SI", "nab": "Slovenska akreditacija (SA)", "agreed": true, "accepts": true, "thirdCountry": false, "acceptingThird": null },
     { "iso": "ES", "nab": "Entidad Nacional de Acreditación (ENAC)", "agreed": true, "accepts": true, "thirdCountry": false, "acceptingThird": null },
-    { "iso": "SE", "nab": "Swedish Board for Accreditation and Conformity Assessment (Swedac)", "agreed": true, "accepts": true, "thirdCountry": true, "acceptingThird": true, "agreements": ["UA", "GB"] }
+    { "iso": "SE", "nab": "Swedish Board for Accreditation and Conformity Assessment (Swedac)", "agreed": true, "accepts": true, "thirdCountry": true, "acceptingThird": true, "agreements": ["UA", "GB", "IN"] }
   ]
 }
