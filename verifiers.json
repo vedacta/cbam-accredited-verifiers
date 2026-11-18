@@ -1,6 +1,6 @@
 {
   "checked": "2026-11-18",
-  "note": "Firms accredited for CBAM verification, each read on its accreditation body's own publication. The Commission had published no list on the checked date. since = the date of the accreditation decision or scope. groups = CBAM activity groups of Annex I to Delegated Regulation (EU) 2025/2551. Accredia's news item of 6 Oct 2026 gives other groups for RINA and SGS than its signed decision Rev. 01; the decision is used. DNV, ICMQ and Korean Standards Association: Accredia register (CSACI annexes of 23 Oct 2026), read 18 Nov 2026; iso is the accreditation body's country, not the firm's.",
+  "note": "Firms accredited for CBAM verification, each read on its accreditation body's own publication. The Commission had published no list on the checked date. since = the date of the accreditation decision or scope. groups = CBAM activity groups of Annex I to Delegated Regulation (EU) 2025/2551. Accredia's news item of 6 Oct 2026 gives other groups for RINA and SGS than its signed decision Rev. 01; the decision is used. DNV, ICMQ and Korean Standards Association: Accredia register (CSACI annexes of 23 Oct 2026), read 18 Nov 2026; iso is the accreditation body's country, not the firm's. On the checked date the Accredia register (search for CBAM in the scope) and the BELAC list were searched for new firms; the groups of the other rows were read on their source on or after 3 Nov 2026.",
   "verifiers": [
     {
       "name": "EmiCert S.A.",
