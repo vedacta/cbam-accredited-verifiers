@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-18",
-  "note": "Firms accredited for CBAM verification, each read on its accreditation body's own publication. The Commission had published no list on the checked date. since = the date of the accreditation decision or scope. groups = CBAM activity groups of Annex I to Delegated Regulation (EU) 2025/2551. Accredia's news item of 6 Oct 2026 gives other groups for RINA and SGS than its signed decision Rev. 01; the decision is used. DNV, ICMQ and Korean Standards Association: Accredia register (CSACI annexes of 23 Oct 2026), read 18 Nov 2026; iso is the accreditation body's country, not the firm's. On the checked date the Accredia register (search for CBAM in the scope) and the BELAC list were searched for new firms; the groups of the other rows were read on their source on or after 3 Nov 2026.",
+  "checked": "2026-12-02",
+  "note": "Firms accredited for CBAM verification, each read on its accreditation body's own publication. The Commission had published no list on the checked date. since = the date of the accreditation decision or scope. groups = CBAM activity groups of Annex I to Delegated Regulation (EU) 2025/2551. Accredia's news item of 6 Oct 2026 gives other groups for RINA and SGS than its signed decision Rev. 01; the decision is used. DNV, ICMQ and Korean Standards Association: Accredia register (CSACI annexes of 23 Oct 2026), read 18 Nov 2026; iso is the accreditation body's country, not the firm's. On the checked date these were searched for CBAM: the Accredia, RvA, Swedac, ESYD and DAkkS registers and BELAC's validation and verification certificates (numbers 001 to 060). The registers of the other bodies that accept applications were not read; a web search named no firm accredited by them. EUROCERT, TÜV AUSTRIA HELLAS and TUV HELLAS: since is the date of the annex read, and an earlier annex may already have covered CBAM; ESYD's press release of 8 Nov 2026 counts four accredited Greek bodies, EmiCert included. DAkkS accredits group LII only together with groups I to V. CARES (RvA V120): a temporary accreditation with restrictive conditions, granted 19 Nov 2026 and valid for up to one year. The groups of the six rows added on 2 Dec 2026 were read that day; those of the other rows on or after 3 Nov 2026.",
   "verifiers": [
     {
       "name": "EmiCert S.A.",
@@ -8,7 +8,7 @@
       "nab": "ESYD",
       "since": "2026-09-14",
       "groups": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "L", "LI", "LII"],
-      "url": "https://esyd.gr/wp-content/uploads/2026/09/EMICERT_874_8-_V1_20_17029_eng.docx"
+      "url": "https://esyd.gr/wp-content/uploads/esyd/eped/bodies/EMICERT_874_8-_V1_20_17029_eng.pdf"
     },
     {
       "name": "Bureau Veritas Italia S.p.A.",
@@ -46,6 +46,12 @@
     {"name": "DNV Business Assurance Italy S.r.l.", "iso": "IT", "nab": "Accredia", "since": "2026-10-23", "groups": ["I", "II", "III", "IV", "V", "VI", "VIII", "LI", "LII"], "url": "https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0027"},
     {"name": "ICMQ S.p.A. Società Benefit", "iso": "IT", "nab": "Accredia", "since": "2026-10-23", "groups": ["I", "V", "VII", "VIII", "LII"], "url": "https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0035"},
     {"name": "Korean Standards Association", "iso": "IT", "nab": "Accredia", "since": "2026-10-23", "groups": ["V", "VI", "VII", "VIII", "LII"], "url": "https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=5521"},
-    {"name": "SGS Belgium NV", "iso": "BE", "nab": "BELAC", "since": "2026-11-05", "groups": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "LI", "LII"], "url": "https://ng3.economie.fgov.be/NI/belac/ghg/scope_pdf/005-VV.pdf"}
+    {"name": "EUROCERT S.A.", "iso": "GR", "nab": "ESYD", "since": "2026-10-29", "groups": ["I", "II", "IV", "LII"], "url": "https://esyd.gr/wp-content/uploads/esyd/eped/bodies/eped_v1_21_en_17029_final.pdf"},
+    {"name": "TÜV AUSTRIA HELLAS Ltd.", "iso": "GR", "nab": "ESYD", "since": "2026-10-29", "groups": ["I", "II", "IV", "V", "VI", "VII", "VIII", "LII"], "url": "https://esyd.gr/wp-content/uploads/esyd/eped/bodies/V1-19_876-6_eng.pdf"},
+    {"name": "TUV HELLAS S.A.", "iso": "GR", "nab": "ESYD", "since": "2026-10-29", "groups": ["I", "II", "III", "IV", "LII"], "url": "https://esyd.gr/wp-content/uploads/esyd/eped/bodies/eped-v1_17_tuv-hellas_17029_en_final.pdf"},
+    {"name": "SGS Belgium NV", "iso": "BE", "nab": "BELAC", "since": "2026-11-05", "groups": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "LI", "LII"], "url": "https://ng3.economie.fgov.be/NI/belac/ghg/scope_pdf/005-VV.pdf"},
+    {"name": "verico SCE", "iso": "DE", "nab": "DAkkS", "since": "2026-11-17", "groups": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "L", "LI", "LII"], "url": "https://dakks.de/files/data/as/pdf/D-VS-19003-01-01.pdf"},
+    {"name": "TÜV SÜD Industrie Service GmbH", "iso": "DE", "nab": "DAkkS", "since": "2026-11-18", "groups": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "L", "LI", "LII"], "url": "https://dakks.de/files/data/as/pdf/D-VS-14153-01-01.pdf"},
+    {"name": "UK Certification Authority for Reinforcing Steels (CARES)", "iso": "NL", "nab": "RvA", "since": "2026-11-19", "groups": ["V", "VIII", "LII"], "url": "https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V120-sce.pdf"}
   ]
 }
