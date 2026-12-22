@@ -1,22 +1,28 @@
-name,country,accreditation_body,since,activity_groups,source_url
-EmiCert S.A.,GR,ESYD,2026-09-14,I II III IV V VI VII VIII L LI LII,https://esyd.gr/wp-content/uploads/esyd/eped/bodies/EMICERT_874_8-_V1_20_17029_eng.pdf
-Bureau Veritas Italia S.p.A.,IT,Accredia,2026-09-28,I II III IV V VI VII VIII L LII,https://www.accredia.it/wp-content/uploads/2026/10/Delibera_CSA_CI_2026-09-28-signed_REV01.pdf
-RINA Services S.p.A.,IT,Accredia,2026-09-28,I II III IV V VI VII VIII L LI LII,https://www.accredia.it/wp-content/uploads/2026/10/Delibera_CSA_CI_2026-09-28-signed_REV01.pdf
-SGS ICS Italia S.r.l.,IT,Accredia,2026-09-28,I II IV V VI VIII L LI LII,https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0053
-Intertek Certification AB,SE,Swedac,2026-10-13,I II III IV V VI VII VIII LI LII,https://ackrediteringar.swedac.se/en/1639
-Integrated Sustainable Solutions Company (ISSC),NL,RvA,2026-10-22,I II III IV V VII VIII LII,https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V118-sce.pdf
-DNV Business Assurance Italy S.r.l.,IT,Accredia,2026-10-23,I II III IV V VI VIII LI LII,https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0027
-ICMQ S.p.A. Società Benefit,IT,Accredia,2026-10-23,I V VII VIII LII,https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0035
-Korean Standards Association,IT,Accredia,2026-10-23,V VI VII VIII LII,https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=5521
-EUROCERT S.A.,GR,ESYD,2026-10-29,I II IV LII,https://esyd.gr/wp-content/uploads/esyd/eped/bodies/eped_v1_21_en_17029_final.pdf
-TÜV AUSTRIA HELLAS Ltd.,GR,ESYD,2026-10-29,I II IV V VI VII VIII LII,https://esyd.gr/wp-content/uploads/esyd/eped/bodies/V1-19_876-6_eng.pdf
-TUV HELLAS S.A.,GR,ESYD,2026-10-29,I II III IV LII,https://esyd.gr/wp-content/uploads/esyd/eped/bodies/eped-v1_17_tuv-hellas_17029_en_final.pdf
-SGS Belgium NV,BE,BELAC,2026-11-05,I II III IV V VI VII VIII LI LII,https://ng3.economie.fgov.be/NI/belac/ghg/scope_pdf/005-VV.pdf
-verico SCE,DE,DAkkS,2026-11-17,I II III IV V VI VII VIII L LI LII,https://dakks.de/files/data/as/pdf/D-VS-19003-01-01.pdf
-TÜV SÜD Industrie Service GmbH,DE,DAkkS,2026-11-18,I II III IV V VI VII VIII L LI LII,https://dakks.de/files/data/as/pdf/D-VS-14153-01-01.pdf
-UK Certification Authority for Reinforcing Steels (CARES),NL,RvA,2026-11-19,V VIII LII,https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V120-sce.pdf
-SIA “DANEM Baltic Verification and Validation”,LV,LATAK,2026-11-23,I II III IV V VI VII VIII LI LII,https://www.latak.gov.lv/lv/media/2594/download
-VDZ Service GmbH,DE,DAkkS,2026-12-07,I L LII,https://dakks.de/files/data/as/pdf/D-VS-16069-01-01.pdf
-DNV Business Assurance B.V.,NL,RvA,2026-12-09,I II III IV V VI VII VIII LII,https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V102-sce.pdf
-TÜV Rheinland Energy & Environment GmbH,DE,DAkkS,2026-12-10,I II IV V VI VIII LI LII,https://dakks.de/files/data/as/pdf/D-VS-11120-01-01.pdf
-"KPMG Cert GmbH, Umweltgutachterorganisation",DE,DAkkS,2026-12-11,II III IV V VI VII VIII LI LII,https://dakks.de/files/data/as/pdf/D-VS-16103-01-01.pdf
+"name","country","accreditation_body","since","activity_groups","source_url","limits_json","scope_note"
+"EmiCert S.A.","GR","ESYD","2026-09-14","I II III IV V VI VII VIII L LI LII","https://esyd.gr/wp-content/uploads/esyd/eped/bodies/EMICERT_874_8-_V1_20_17029_eng.pdf","",""
+"Bureau Veritas Italia S.p.A.","IT","Accredia","2026-09-28","I II III IV V VI VII VIII L LII","https://www.accredia.it/wp-content/uploads/2026/10/Delibera_CSA_CI_2026-09-28-signed_REV01.pdf","",""
+"RINA Services S.p.A.","IT","Accredia","2026-09-28","I II III IV V VI VII VIII L LI LII","https://www.accredia.it/wp-content/uploads/2026/10/Delibera_CSA_CI_2026-09-28-signed_REV01.pdf","",""
+"SGS ICS Italia S.r.l.","IT","Accredia","2026-09-28","I II IV V VI VIII L LI LII","https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0053","",""
+"Intertek Certification AB","SE","Swedac","2026-10-13","I II III IV V VI VII VIII LI LII","https://ackrediteringar.swedac.se/en/1639","",""
+"Integrated Sustainable Solutions Company (ISSC)","NL","RvA","2026-10-22","I II III IV V VII VIII LII","https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V118-sce.pdf","",""
+"DNV Business Assurance Italy S.r.l.","IT","Accredia","2026-10-23","I II III IV V VI VIII LI LII","https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0027","",""
+"ICMQ S.p.A. Società Benefit","IT","Accredia","2026-10-23","I V VII VIII LII","https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=0035","",""
+"Korean Standards Association","IT","Accredia","2026-10-23","V VI VII VIII LII","https://services.accredia.it/ppsearch/accredia_orgmask.jsp?ID_LINK=1733&area=310&PPSEARCH_ORG_SEARCH_MASK_ORG=5521","",""
+"EUROCERT S.A.","GR","ESYD","2026-10-29","I II IV LII","https://esyd.gr/wp-content/uploads/esyd/eped/bodies/eped_v1_21_en_17029_final.pdf","",""
+"TÜV AUSTRIA HELLAS Ltd.","GR","ESYD","2026-10-29","I II IV V VI VII VIII LII","https://esyd.gr/wp-content/uploads/esyd/eped/bodies/V1-19_876-6_eng.pdf","",""
+"TUV HELLAS S.A.","GR","ESYD","2026-10-29","I II III IV LII","https://esyd.gr/wp-content/uploads/esyd/eped/bodies/eped-v1_17_tuv-hellas_17029_en_final.pdf","",""
+"SGS Belgium NV","BE","BELAC","2026-11-05","I II III IV V VI VII VIII LI LII","https://ng3.economie.fgov.be/NI/belac/ghg/scope_pdf/005-VV.pdf","",""
+"verico SCE","DE","DAkkS","2026-11-17","I II III IV V VI VII VIII L LI LII","https://dakks.de/files/data/as/pdf/D-VS-19003-01-01.pdf","","LII only together with groups I to V"
+"TÜV SÜD Industrie Service GmbH","DE","DAkkS","2026-11-18","I II III IV V VI VII VIII L LI LII","https://dakks.de/files/data/as/pdf/D-VS-14153-01-01.pdf","","LII only together with groups I to V"
+"UK Certification Authority for Reinforcing Steels (CARES)","NL","RvA","2026-11-19","V VIII LII","https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V120-sce.pdf","{""VIII"":{""goods"":[""Iron or steel products""],""cn"":""72, 73""}}","Temporary accreditation with restrictive conditions; consult scope and JSON note"
+"Polcargo International Sp. z o.o.","PL","PCA","2026-11-20","I II III IV V VI VII VIII LI LII","https://www.pca.gov.pl/akredytowane-podmioty/akredytacje-aktywne/weryfikatorzy-ghg/PL-VG-0002,podmiot.html","",""
+"SIA “DANEM Baltic Verification and Validation”","LV","LATAK","2026-11-23","I II III IV V VI VII VIII LI LII","https://www.latak.gov.lv/lv/media/2594/download","",""
+"VDZ Service GmbH","DE","DAkkS","2026-12-07","I L LII","https://dakks.de/files/data/as/pdf/D-VS-16069-01-01.pdf","","LII only together with groups I to V"
+"ARPenviro, s.r.o.","SK","SNAS","2026-12-09","I II IV LII","https://ais.snas.sk/api/web/download/730517","","LII only with I to V; III, V, VI, VII, VIII omitted pending witness assessment"
+"DNV Business Assurance B.V.","NL","RvA","2026-12-09","I II III IV V VI VII VIII LII","https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V102-sce.pdf","","Temporary accreditation with restrictive conditions; consult scope and JSON note"
+"TÜV Rheinland Energy & Environment GmbH","DE","DAkkS","2026-12-10","I II IV V VI VIII LI LII","https://dakks.de/files/data/as/pdf/D-VS-11120-01-01.pdf","","LII only together with groups I to V"
+"KPMG Cert GmbH, Umweltgutachterorganisation","DE","DAkkS","2026-12-11","II III IV V VI VII VIII LI LII","https://dakks.de/files/data/as/pdf/D-VS-16103-01-01.pdf","","LII only together with groups I to V"
+"Auden Polska Accreditation S.A.","PL","PCA","2026-12-11","V VIII","https://www.pca.gov.pl/akredytowane-podmioty/akredytacje-aktywne/weryfikatorzy-ghg/PL-VG-0018,podmiot.html","{""V"":{""goods"":[""Crude steel""],""cn"":""7206, 7207, 7218, 7224""},""VIII"":{""goods"":[""Iron or steel products""],""cn"":""72, 73""}}",""
+"LGAI Technological Center, S.A. (Applus+)","ES","ENAC","2026-12-14","I III IV V VI VII VIII LII","https://www.enac.es/documents/7020/c83eb0b0-359b-432e-9451-b14ec081f6f1","",""
+"China Quality Certification Centre Co., Ltd (CQC)","NL","RvA","2026-12-17","V VI VII VIII LII","https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V116-sce.pdf","","Temporary accreditation with restrictive conditions; consult scope and JSON note"
+"SCS Global Services Europe B.V.","NL","RvA","2026-12-17","IV VIII LII","https://www.rva.nl/wp-content/uploads/scopes_files/home/rva-ftp/V114-sce.pdf","","Temporary accreditation with restrictive conditions; consult scope and JSON note"
